@@ -1,0 +1,8 @@
+G0 solved: practice 21 held-out types 18
+hand-picked rules: practice 27 held-out types 34
+G1: practice 26 held-out types 27 score 12.03->13.53 kept 5 [[60, ["self"]], [1, ["self", "prevfull", "abovefull"]], [4, ["self", "runlen"]]]
+G2: practice 29 held-out types 33 score 13.53->16.32 kept 3 [[60, ["size"]], [7, ["self", "abovefull", "up", "near8"]], [1, ["self", "prevfull", "abovefull"]], [7, ["self", "near4", "commonest", "colodd"]], [4, ["self", "runlen"]]]
+G3: practice 29 held-out types 34 score 16.32->17.82 kept 4 [[60, ["size"]], [7, ["self", "abovefull", "near8"]], [1, ["self", "prevfull"]], [7, ["self", "near4"]], [4, ["self", "runlen"]]]
+G4: practice 32 held-out types 34 score 17.82->17.82 kept 2 [[60, ["size"]], [7, ["self", "abovefull", "near8"]], [7, ["left", "nextfull"]], [1, ["self", "prevfull"]], [7, ["self", "near4"]], [4, ["self", "runlen"]]]
+evaluations 261 steps 84747539
+real	11m49.968s

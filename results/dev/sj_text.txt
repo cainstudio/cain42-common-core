@@ -1,0 +1,14 @@
+task sygus 11440431 11440431 solved=0 found=0 ops=200001 prog=
+task sygus firstname-long firstname solved=0 found=0 ops=200023 prog=
+task sygus initials-long initials solved=0 found=0 ops=200010 prog=
+task sygus name-combine-3-long name-combine-3 solved=0 found=0 ops=200004 prog=
+task sygus name-combine-4-long name-combine-4 solved=0 found=0 ops=200007 prog=
+task sygus name-combine-long name-combine solved=1 found=1 ops=20761 prog=(cat (push IN0 #32) IN1)
+task sygus phone-10-long phone-10 solved=0 found=0 ops=200015 prog=
+task sygus phone-2-long phone-2 solved=1 found=1 ops=25379 prog=(drop IN0 #8)
+task sygus phone-3-long phone-3 solved=0 found=0 ops=200007 prog=
+task sygus phone-4-long phone-4 solved=1 found=1 ops=1 prog=(symbols IN0)
+task sygus phone-6-long phone-6 solved=0 found=0 ops=200021 prog=
+task sygus phone-7-long phone-7 solved=0 found=0 ops=200021 prog=
+task sygus phone-long phone solved=1 found=1 ops=24974 prog=(take IN0 #3)
+task sygus reverse-name-long reverse-name solved=1 found=1 ops=20788 prog=(cat (push IN1 #32) IN0)

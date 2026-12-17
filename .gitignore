@@ -1,0 +1,5 @@
+core
+tasks/*.txt
+data/
+results/**/*.part
+__pycache__/
