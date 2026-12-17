@@ -1,0 +1,18 @@
+// Generational lab: records each task's search once, then replays it for any rule list. Every replay is charged the full number of steps a fresh run would take.
+#define LIB
+#include "g.cpp"
+#include <random>
+using Rng = mt19937_64; static const int NF = 31, B = 1000;
+struct R1 { vector<int> f; int depth; bool operator<(const R1& o) const { return tie(f, depth) < tie(o.f, o.depth); } }; using Genome = vector<R1>;
+struct Tk { TaskT t; vector<Cand> c; bool found, solved; long end; vector<vector<vector<vector<Seq>>>> feat; map<vector<int>, vector<signed char>> memo; int type; };   // memo: per candidate, 0 no fit, 1 fits but wrong, 2 fits and right
+static vector<Tk> W; static vector<string> Types;
+static int rule1(Tk& k, int c, const vector<int>& fs) { const auto& v = k.c[c].v; const int N = v.size(), K = k.t.ntrain; if (k.feat.empty()) k.feat.resize(k.c.size()); auto& F_ = k.feat[c]; if (F_.empty()) F_.resize(NF); vector<Seq> tmp, t2; for (int f : fs) if (F_[f].empty()) for (int i = 0; i < N; i++) F_[f].push_back(feats(rowsOf(v[i], tmp), f));
+  unordered_map<u64, int> m; set<int> im; bool right = true; for (int i = 0; i < N; i++) { auto& b = rowsOf(k.t.out[i], t2); auto& a = F_[fs[0]][i]; if (i >= K && (a.size() != b.size() || (a.size() && a[0].size() != b[0].size()))) right = false; for (size_t r = 0; r < a.size(); r++) for (size_t x = 0; x < a[r].size(); x++) { u64 h = 3; for (int f : fs) h = mixh(h, (u64)(int64_t)F_[f][i][r][x]); if (i < K) { auto it = m.emplace(h, b[r][x]).first; im.insert(b[r][x]); if (it->second != b[r][x]) return 0; } else { auto it = m.find(h); if (it == m.end()) return 0; if (right && it->second != b[r][x]) right = false; } } if (i == K - 1 && im.size() < 2) return 0; } return right ? 2 : 1; }
+struct Res { int s = 0, w = 0; long steps = 0; }; static long WORK = 0, EVALS = 0;
+static Res run(Tk& k, const Genome& g, long limit = B) { Res r; long extra = 0; for (size_t c = 0; c < k.c.size(); c++) { long at = k.c[c].at + extra; if (at >= limit) break; u64 used = 0; for (auto& R_ : g) { if (k.c[c].cost > R_.depth) continue; if (at >= limit) break; at++; extra++; for (int f : R_.f) if (!(used >> f & 1)) { used |= 1ull << f; at++; extra++; } vector<int> key = R_.f; sort(key.begin(), key.end()); auto& m = k.memo[key]; if (m.empty()) m.assign(k.c.size(), -1); if (m[c] < 0) m[c] = rule1(k, c, R_.f); if (m[c]) { r.steps = at; (m[c] == 2 ? r.s : r.w) = 1; WORK += r.steps; return r; } } }
+  r.steps = min(limit, k.end + extra); if (k.found && k.end + extra <= limit) (k.solved ? r.s : r.w) = 1; WORK += r.steps; return r; }
+static void load(const char* f, int lim = B) { auto T = readTasks(f); map<string, int> id; for (auto& t : T) { W.emplace_back(); Tk& k = W.back(); k.t = t; REC = &k.c; Found r = solve(t, lim, false, false, true); REC = nullptr; k.found = r.found; k.solved = r.solved; k.end = r.ops; string n = t.bench + ":" + t.fam; if (!id.count(n)) { id[n] = Types.size(); Types.push_back(n); } k.type = id[n]; } }
+static Genome parseG(const char* f) { Genome g; ifstream z(f); string l; while (getline(z, l)) { stringstream q(l); string w; R1 r; q >> w >> r.depth; while (q >> w) r.f.push_back(find(FN.begin(), FN.end(), w) - FN.begin()); g.push_back(r); } return g; }
+#ifndef NOMAIN
+int main(int c, char** v) { steps(); Price.assign(S.size(), 3); load(v[1]); Genome g = parseG(v[2]); size_t n = 0; for (auto& k : W) { n += k.c.size(); Res r = run(k, g); printf("%s %s solved=%d found=%d ops=%ld\n", k.t.bench.c_str(), k.t.name.c_str(), r.s, r.s || r.w, r.steps); } fprintf(stderr, "%zu tasks, %zu recorded candidates\n", W.size(), n); }
+#endif

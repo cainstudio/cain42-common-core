@@ -1,0 +1,120 @@
+task listfn c001 c001 solved=1 found=1 ops=118444 prog=(symbols (show (at IN0 #2)))
+task listfn c004 c004 solved=0 found=0 ops=200014 prog=
+task listfn c005 c005 solved=0 found=0 ops=200017 prog=
+task listfn c010 c010 solved=0 found=0 ops=200006 prog=
+task listfn c011 c011 solved=0 found=0 ops=200015 prog=
+task listfn c013 c013 solved=0 found=0 ops=200026 prog=
+task listfn c016 c016 solved=0 found=0 ops=200026 prog=
+task listfn c018 c018 solved=0 found=0 ops=200030 prog=
+task listfn c020 c020 solved=1 found=1 ops=14481 prog=(cat (lastrow (runs IN0)) (tail IN0))
+task listfn c021 c021 solved=0 found=0 ops=200033 prog=
+task listfn c022 c022 solved=0 found=0 ops=200001 prog=
+task listfn c023 c023 solved=0 found=0 ops=200005 prog=
+task listfn c024 c024 solved=0 found=0 ops=200029 prog=
+task listfn c026 c026 solved=0 found=0 ops=200017 prog=
+task listfn c028 c028 solved=0 found=0 ops=200033 prog=
+task listfn c030 c030 solved=1 found=1 ops=50961 prog=(rev (drop (rev IN0) #2))
+task listfn c032 c032 solved=0 found=0 ops=200001 prog=
+task listfn c033 c033 solved=0 found=0 ops=200010 prog=
+task listfn c034 c034 solved=0 found=0 ops=200005 prog=
+task listfn c038 c038 solved=1 found=1 ops=15411 prog=(push IN0 #9)
+task listfn c040 c040 solved=0 found=0 ops=200015 prog=
+task listfn c041 c041 solved=1 found=1 ops=77136 prog=(fill #9 #1)
+task listfn c042 c042 solved=1 found=1 ops=1176 prog=(symbols (range #2))
+task listfn c043 c043 solved=1 found=1 ops=8814 prog=(symbols (range #5))
+task listfn c045 c045 solved=1 found=1 ops=0 prog=IN0
+task listfn c049 c049 solved=1 found=1 ops=755 prog=(tail IN0)
+task listfn c050 c050 solved=1 found=1 ops=2732 prog=(cat (take IN0 #1) IN0)
+task listfn c052 c052 solved=0 found=0 ops=200026 prog=
+task listfn c057 c057 solved=0 found=0 ops=200005 prog=
+task listfn c064 c064 solved=1 found=1 ops=10816 prog=(drop (right IN0) #2)
+task listfn c065 c065 solved=1 found=1 ops=50545 prog=(cat (cons #9 IN0) (fill #7 #1))
+task listfn c066 c066 solved=1 found=1 ops=2724 prog=(cat (tail IN0) (take IN0 #1))
+task listfn c071 c071 solved=1 found=1 ops=1 prog=(symbols IN0)
+task listfn c078 c078 solved=1 found=1 ops=29890 prog=(only IN0 (max IN0))
+task listfn c081 c081 solved=1 found=1 ops=125401 prog=(row (runs IN0) #2)
+task listfn c083 c083 solved=0 found=0 ops=200082 prog=
+task listfn c084 c084 solved=0 found=0 ops=200012 prog=
+task listfn c086 c086 solved=0 found=0 ops=200030 prog=
+task listfn c087 c087 solved=0 found=0 ops=200001 prog=
+task listfn c088 c088 solved=1 found=1 ops=169666 prog=(cat (rev (take IN0 #4)) (drop IN0 #4))
+task listfn c092 c092 solved=0 found=0 ops=200016 prog=
+task listfn c095 c095 solved=1 found=1 ops=11115 prog=(drop (right IN0) #2)
+task listfn c098 c098 solved=1 found=1 ops=150434 prog=(plus IN0 (cumsum (counts IN0)))
+task listfn c099 c099 solved=0 found=0 ops=200180 prog=
+task listfn c105 c105 solved=1 found=1 ops=791 prog=(cat (init IN0) (tail IN0))
+task listfn c108 c108 solved=1 found=1 ops=58359 prog=(fill (sum IN0) #1)
+task listfn c110 c110 solved=0 found=0 ops=200005 prog=
+task listfn c114 c114 solved=1 found=1 ops=14768 prog=(cat (lastrow (runs IN0)) IN0)
+task listfn c115 c115 solved=0 found=0 ops=200022 prog=
+task listfn c116 c116 solved=0 found=0 ops=200012 prog=
+task listfn c120 c120 solved=1 found=1 ops=2794 prog=(take IN0 #1)
+task listfn c122 c122 solved=1 found=1 ops=124368 prog=(lastrow (runs (right IN0)))
+task listfn c124 c124 solved=0 found=0 ops=200022 prog=
+task listfn c125 c125 solved=0 found=0 ops=200030 prog=
+task listfn c128 c128 solved=0 found=0 ops=200021 prog=
+task listfn c129 c129 solved=0 found=0 ops=200018 prog=
+task listfn c130 c130 solved=0 found=0 ops=200025 prog=
+task listfn c131 c131 solved=0 found=0 ops=200018 prog=
+task listfn c132 c132 solved=1 found=1 ops=10983 prog=(cat (take IN0 #2) (drop IN0 #3))
+task listfn c134 c134 solved=0 found=0 ops=200027 prog=
+task listfn c135 c135 solved=0 found=0 ops=200024 prog=
+task listfn c145 c145 solved=0 found=0 ops=200016 prog=
+task listfn c146 c146 solved=0 found=0 ops=200014 prog=
+task listfn c147 c147 solved=0 found=0 ops=200009 prog=
+task listfn c150 c150 solved=0 found=0 ops=200028 prog=
+task listfn c151 c151 solved=0 found=0 ops=200000 prog=
+task listfn c152 c152 solved=0 found=0 ops=200020 prog=
+task listfn c153 c153 solved=0 found=0 ops=200029 prog=
+task listfn c156 c156 solved=0 found=0 ops=200000 prog=
+task listfn c157 c157 solved=0 found=0 ops=200009 prog=
+task listfn c158 c158 solved=0 found=0 ops=200022 prog=
+task listfn c160 c160 solved=0 found=0 ops=200003 prog=
+task listfn c162 c162 solved=1 found=1 ops=1 prog=(symbols IN0)
+task listfn c164 c164 solved=0 found=0 ops=200053 prog=
+task listfn c165 c165 solved=0 found=0 ops=200000 prog=
+task listfn c166 c166 solved=0 found=0 ops=200023 prog=
+task listfn c168 c168 solved=0 found=0 ops=200057 prog=
+task listfn c170 c170 solved=1 found=1 ops=16001 prog=(cat (take IN0 #1) (lastrow (runs IN0)))
+task listfn c174 c174 solved=0 found=0 ops=200025 prog=
+task listfn c177 c177 solved=0 found=0 ops=200007 prog=
+task listfn c180 c180 solved=0 found=0 ops=200004 prog=
+task listfn c182 c182 solved=0 found=0 ops=200007 prog=
+task listfn c184 c184 solved=0 found=0 ops=200016 prog=
+task listfn c186 c186 solved=1 found=1 ops=38791 prog=(above IN0 (first IN0))
+task listfn c187 c187 solved=1 found=1 ops=1940 prog=(cat (push IN0 #0) IN0)
+task listfn c189 c189 solved=0 found=0 ops=200031 prog=
+task listfn c191 c191 solved=0 found=0 ops=200007 prog=
+task listfn c192 c192 solved=0 found=0 ops=200006 prog=
+task listfn c193 c193 solved=0 found=0 ops=200024 prog=
+task listfn c194 c194 solved=1 found=1 ops=75513 prog=(cat (rev (push IN0 (len IN0))) (fill (len IN0) #1))
+task listfn c197 c197 solved=1 found=1 ops=182 prog=(counts IN0)
+task listfn c198 c198 solved=1 found=1 ops=85419 prog=(rev (sort (uniq IN0)))
+task listfn c200 c200 solved=0 found=0 ops=200015 prog=
+task listfn c202 c202 solved=0 found=0 ops=200011 prog=
+task listfn c204 c204 solved=0 found=0 ops=200012 prog=
+task listfn c205 c205 solved=0 found=0 ops=200015 prog=
+task listfn c209 c209 solved=0 found=0 ops=200032 prog=
+task listfn c212 c212 solved=0 found=0 ops=200026 prog=
+task listfn c215 c215 solved=0 found=0 ops=200014 prog=
+task listfn c216 c216 solved=0 found=0 ops=200168 prog=
+task listfn c218 c218 solved=0 found=0 ops=200019 prog=
+task listfn c219 c219 solved=1 found=1 ops=56204 prog=(rev (evens (rev IN0)))
+task listfn c220 c220 solved=0 found=0 ops=200001 prog=
+task listfn c224 c224 solved=1 found=1 ops=53260 prog=(cat (evens (rev IN0)) (rev (odds (rev IN0))))
+task listfn c225 c225 solved=0 found=0 ops=200010 prog=
+task listfn c227 c227 solved=0 found=0 ops=200005 prog=
+task listfn c230 c230 solved=0 found=0 ops=200005 prog=
+task listfn c231 c231 solved=0 found=0 ops=200013 prog=
+task listfn c232 c232 solved=0 found=0 ops=200020 prog=
+task listfn c234 c234 solved=0 found=0 ops=200016 prog=
+task listfn c236 c236 solved=0 found=0 ops=200000 prog=
+task listfn c238 c238 solved=0 found=0 ops=200027 prog=
+task listfn c239 c239 solved=0 found=0 ops=200024 prog=
+task listfn c240 c240 solved=0 found=0 ops=200013 prog=
+task listfn c242 c242 solved=0 found=0 ops=200018 prog=
+task listfn c243 c243 solved=0 found=0 ops=200012 prog=
+task listfn c244 c244 solved=0 found=0 ops=200023 prog=
+task listfn c248 c248 solved=0 found=0 ops=200018 prog=
+task listfn c249 c249 solved=0 found=0 ops=200017 prog=
+task listfn c250 c250 solved=0 found=0 ops=200024 prog=

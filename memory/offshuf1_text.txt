@@ -1,0 +1,104 @@
+price above 3
+price add 3
+price addall 3
+price at 3
+price below 3
+price beside 3
+price bigger 3
+price bigobj 3
+price cat 4
+price chop 3
+price cons 3
+price count 3
+price counts 2
+price crop 3
+price cumsum 3
+price cut 3
+price diff 4
+price digits 4
+price drop 2
+price evens 3
+price fall 3
+price fill 3
+price find 3
+price first 3
+price flat 3
+price gcat 3
+price gdrop 3
+price ginit 4
+price glen 3
+price gonly 3
+price gover 3
+price grev 2
+price gsame 3
+price gsort 4
+price gtail 3
+price gtake 3
+price guniq 4
+price gwithout 3
+price half 3
+price holes 3
+price init 2
+price inside 3
+price join 3
+price last 3
+price lastrow 3
+price least 3
+price len 3
+price letters 3
+price longest 4
+price lower 3
+price mask 2
+price max 3
+price min 3
+price modall 3
+price most 3
+price mul 3
+price mulall 3
+price odds 3
+price only 3
+price over 4
+price plus 4
+price push 3
+price range 3
+price rank 4
+price read 3
+price replace 3
+price rev 3
+price right 2
+price rim 2
+price row 3
+price rowset 3
+price runs 3
+price same 3
+price shift 2
+price show 3
+price smallobj 3
+price smooth 4
+price sort 4
+price sub 3
+price sum 3
+price swap 3
+price tail 4
+price take 3
+price turn 4
+price turnby 3
+price uniq 4
+price upper 3
+price without 3
+item 4 G (grev (bigger X #2))
+item 4 G (gwithout (smallobj X) #0)
+item 4 L (show (len X))
+item 4 G (runs (row X #3))
+item 4 L (take (shift X #0) #3)
+item 4 L (replace (rank X) #1 #0)
+item 4 L (show (first X))
+item 4 L (max (below X #2))
+item 4 G (guniq (crop X))
+item 4 L (len (above X #1))
+item 4 L (max (shift (mulall X #0) #2))
+item 4 L (without (replace X #3 #3) #3)
+item 4 G (mul (first (flat X)) #2)
+item 4 G (flat (inside X))
+item 4 L (last (range (least X)))
+item 4 L (last (cumsum X))

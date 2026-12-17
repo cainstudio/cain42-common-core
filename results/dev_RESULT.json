@@ -1,0 +1,356 @@
+{
+ "split": "dev",
+ "tasks": {
+  "arc1": 391,
+  "arc1d": 100,
+  "concept": 60,
+  "listfn": 120,
+  "sygus": 14
+ },
+ "solved": {
+  "none": {
+   "arc1": 19.0,
+   "concept": 0.0,
+   "arc1d": 18.0,
+   "listfn": 25.0,
+   "sygus": 2.0,
+   "all": 64.0
+  },
+  "s": {
+   "arc1": 25.0,
+   "concept": 0.0,
+   "arc1d": 22.0,
+   "listfn": 28.0,
+   "sygus": 3.0,
+   "all": 78.0
+  },
+  "j": {
+   "arc1": 19.0,
+   "concept": 0.0,
+   "arc1d": 21.0,
+   "listfn": 33.0,
+   "sygus": 4.0,
+   "all": 77.0
+  },
+  "split": {
+   "arc1": 25.0,
+   "concept": 0.0,
+   "arc1d": 22.0,
+   "listfn": 28.0,
+   "sygus": 5.0,
+   "all": 80.0
+  },
+  "either-x2": {
+   "arc1": 25.0,
+   "concept": 0.0,
+   "arc1d": 25.0,
+   "listfn": 35.0,
+   "sygus": 5.0,
+   "all": 90.0
+  },
+  "sj": {
+   "arc1": 25.0,
+   "concept": 0.0,
+   "arc1d": 25.0,
+   "listfn": 35.0,
+   "sygus": 5.0,
+   "all": 90.0
+  },
+  "all": {
+   "arc1": 26.0,
+   "concept": 0.0,
+   "arc1d": 26.0,
+   "listfn": 39.0,
+   "sygus": 5.0,
+   "all": 96.0
+  },
+  "allprices": {
+   "arc1": 25.0,
+   "concept": 0.0,
+   "arc1d": 19.0,
+   "listfn": 38.0,
+   "sygus": 5.0,
+   "all": 87.0
+  },
+  "alllibrary": {
+   "arc1": 25.0,
+   "concept": 0.0,
+   "arc1d": 27.0,
+   "listfn": 37.0,
+   "sygus": 5.0,
+   "all": 94.0
+  },
+  "allhalf": {
+   "arc1": 25.0,
+   "concept": 0.0,
+   "arc1d": 26.0,
+   "listfn": 37.0,
+   "sygus": 5.0,
+   "all": 93.0
+  },
+  "allshuf": {
+   "arc1": 24.2,
+   "concept": 0.0,
+   "arc1d": 22.8,
+   "listfn": 32.4,
+   "sygus": 5.0,
+   "all": 84.4
+  },
+  "off": {
+   "arc1": 25.0,
+   "concept": 0.0,
+   "arc1d": 18.0,
+   "listfn": 34.0,
+   "sygus": 5.0,
+   "all": 82.0
+  },
+  "offhalf": {
+   "arc1": 25.0,
+   "concept": 0.0,
+   "arc1d": 22.0,
+   "listfn": 30.0,
+   "sygus": 5.0,
+   "all": 82.0
+  },
+  "offshuf": {
+   "arc1": 24.2,
+   "concept": 0.0,
+   "arc1d": 22.4,
+   "listfn": 31.0,
+   "sygus": 5.0,
+   "all": 82.6
+  }
+ },
+ "H1 one shared search does the work of two": {
+  "supported": true,
+  "adjusted_p": 0.00612,
+  "tests": [
+   {
+    "a": "sj",
+    "b": "s",
+    "difference": 12.0,
+    "interval95": [
+     5.0,
+     20.0
+    ],
+    "families_changed": 11,
+    "p": 0.00054
+   },
+   {
+    "a": "sj",
+    "b": "j",
+    "difference": 13.0,
+    "interval95": [
+     6.0,
+     21.0
+    ],
+    "families_changed": 12,
+    "p": 0.00027
+   },
+   {
+    "a": "sj",
+    "b": "split",
+    "difference": 10.0,
+    "interval95": [
+     4.0,
+     17.0
+    ],
+    "families_changed": 9,
+    "p": 0.00204
+   }
+  ]
+ },
+ "H2 memory from other domains helps": {
+  "supported": false,
+  "adjusted_p": 0.9862,
+  "tests": [
+   {
+    "a": "off",
+    "b": "sj",
+    "difference": -8.0,
+    "interval95": [
+     -17.0,
+     0.0
+    ],
+    "families_changed": 12,
+    "p": 0.9862
+   },
+   {
+    "a": "off",
+    "b": "offshuf",
+    "difference": -0.6,
+    "interval95": [
+     -7.0,
+     5.4
+    ],
+    "families_changed": 20,
+    "p": 0.59565
+   }
+  ]
+ },
+ "H3 memory from all development tasks helps": {
+  "supported": true,
+  "adjusted_p": 0.03188,
+  "tests": [
+   {
+    "a": "all",
+    "b": "sj",
+    "difference": 6.0,
+    "interval95": [
+     2.0,
+     11.0
+    ],
+    "families_changed": 6,
+    "p": 0.01594
+   },
+   {
+    "a": "all",
+    "b": "allshuf",
+    "difference": 11.6,
+    "interval95": [
+     6.0,
+     17.6
+    ],
+    "families_changed": 22,
+    "p": 2e-05
+   }
+  ]
+ },
+ "other": [
+  {
+   "a": "sj",
+   "b": "none",
+   "difference": 26.0,
+   "interval95": [
+    16.0,
+    37.0
+   ],
+   "families_changed": 24,
+   "p": 0.0
+  },
+  {
+   "a": "sj",
+   "b": "either-x2",
+   "difference": 0,
+   "interval95": [
+    0.0,
+    0.0
+   ],
+   "families_changed": 0,
+   "p": 1.0
+  },
+  {
+   "a": "allhalf",
+   "b": "sj",
+   "difference": 3.0,
+   "interval95": [
+    0.0,
+    7.0
+   ],
+   "families_changed": 3,
+   "p": 0.1252
+  },
+  {
+   "a": "offhalf",
+   "b": "sj",
+   "difference": -8.0,
+   "interval95": [
+    -15.0,
+    -3.0
+   ],
+   "families_changed": 7,
+   "p": 1.0
+  },
+  {
+   "a": "allprices",
+   "b": "sj",
+   "difference": -3.0,
+   "interval95": [
+    -11.0,
+    3.0
+   ],
+   "families_changed": 7,
+   "p": 0.85979
+  },
+  {
+   "a": "alllibrary",
+   "b": "sj",
+   "difference": 4.0,
+   "interval95": [
+    1.0,
+    8.0
+   ],
+   "families_changed": 4,
+   "p": 0.06202
+  },
+  {
+   "a": "sj",
+   "b": "all",
+   "difference": -6.0,
+   "interval95": [
+    -11.0,
+    -2.0
+   ],
+   "families_changed": 6,
+   "p": 1.0
+  },
+  {
+   "a": "sj",
+   "b": "off",
+   "difference": 8.0,
+   "interval95": [
+    0.0,
+    17.0
+   ],
+   "families_changed": 12,
+   "p": 0.04836
+  }
+ ],
+ "answers_and_wrong": {
+  "none": [
+   67,
+   3
+  ],
+  "s": [
+   92,
+   14
+  ],
+  "j": [
+   82,
+   5
+  ],
+  "sj": [
+   107,
+   17
+  ],
+  "all": [
+   111,
+   15
+  ],
+  "off": [
+   97,
+   15
+  ]
+ },
+ "learning": {
+  "steps_to_learn": 118685815,
+  "steps_per_solved_task": {
+   "sj": 1318615,
+   "off": 1462470,
+   "all": 1220404
+  },
+  "extra_solved": {
+   "off": -8.0,
+   "all": 6.0
+  },
+  "off_tasks_to_repay": null,
+  "all_tasks_to_repay": 8623
+ },
+ "curve_sj": {
+  "1000": 39.0,
+  "10000": 53.0,
+  "50000": 69.0,
+  "100000": 79.0,
+  "200000": 90.0
+ }
+}

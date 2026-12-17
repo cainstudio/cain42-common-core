@@ -1,0 +1,14 @@
+// The generational test. Everything is learned on development tasks. SCORE is a second task file that is only scored, or "-" for a rehearsal scored on held-out development types.
+// usage: final DEV SCORE SEED0 SEEDS PROPOSALS GENERATIONS DRAWS
+#define EVOLIB
+#include "evo.cpp"
+int main(int c, char** v) { if (c < 8) return 2; steps(); Price.assign(S.size(), 3); load(v[1]); const int nd = W.size(), ntype = Types.size(); bool real = strcmp(v[2], "-"); vector<int> FT; if (real) { map<string, int> before; for (auto& t : Types) before[t]; load(v[2]); for (int i = nd; i < (int)W.size(); i++) { if (W[i].type < ntype) throw runtime_error("a final task shares a type with development"); FT.push_back(i); } Types.resize(ntype); }
+  int s0 = atoi(v[3]), ns = atoi(v[4]), n = atoi(v[5]), K = atoi(v[6]), DR = atoi(v[7]); Genome hand = {{{0}, 60}, {{0, 1, 2}, 4}, {{0, 19}, 4}, {{0, 20}, 4}, {{0, 21, 22}, 4}, {{0, 11}, 4}};
+  Editor informed; for (int f : {1, 2, 11, 19, 20, 21, 22}) informed.f[f] = 10;
+  for (int s = s0; s < s0 + ns; s++) { auto P = split(s, 4); auto &A = P[0], &V = P[1], &TP = P[2]; const auto& TS = real ? FT : P[3];
+    auto row = [&](const string& arm, int k, int d, const Genome& g, long work) { long keep = WORK; int so = 0, wr = 0; string b; for (int t : TS) { Res r = run(W[t], g); so += r.s; wr += r.w; b += r.s ? '1' : r.w ? 'x' : '0'; if (real) vector<vector<vector<vector<Seq>>>>().swap(W[t].feat); } printf("%d\t%s\t%d\t%d\t%d\t%d\t%ld\t%s\t%s\n", s, arm.c_str(), k, d, so, wr, work, text(g).c_str(), b.c_str()); WORK = keep; };
+    row("A.original", 0, 0, G0(), 0); row("A.hand", 0, 0, hand, 0); Editor evolved;
+    for (int mode = 0; mode < 2; mode++) { Rng r(s * 1000 + 1); Editor e; Genome g = G0(); long w0 = WORK; for (int k = 1; k <= K; k++) { vector<Log> L; Genome h = improve(g, e, A, n, r, &L); if (eval(h, V).score >= eval(g, V).score - 1e-9) g = h; if (mode) learn(e, L); row(mode ? "A.evolving" : "A.fixed", k, 0, g, WORK - w0); } if (mode) evolved = e; }
+    { Rng r(s * 1000 + 2); Genome g = G0(); double best = -1; long w0 = WORK; for (int k = 0; k < K; k++) { Genome h = improve(G0(), Editor(), A, n, r); double x = eval(h, V).score; if (x > best) best = x, g = h; } row("A.restart", K, 0, g, WORK - w0); }
+    struct Arm { const char* name; const Editor* e; int n; }; Editor orig; for (Arm a : {Arm{"B.original", &orig, n}, Arm{"B.evolved", &evolved, n}, Arm{"B.allwork", &orig, n * (K + 1)}, Arm{"B.informed", &informed, n}, Arm{"B.shuffled", nullptr, n}}) for (int d = 0; d < DR; d++) { Rng q(s * 1000 + 500 + d); Editor sh = evolved; if (!a.e) { Rng z(s * 1000 + 900 + d); for (int i = NF - 1; i > 0; i--) swap(sh.f[i], sh.f[z() % (i + 1)]); for (int i = NO - 1; i > 0; i--) swap(sh.o[i], sh.o[z() % (i + 1)]); } long w0 = WORK; Genome g = improve(G0(), a.e ? *a.e : sh, TP, a.n, q); row(a.name, 0, d, g, WORK - w0); }
+    fflush(stdout); } }

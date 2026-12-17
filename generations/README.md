@@ -11,6 +11,8 @@
 | G4 | 32 | 34 |
 | Rules picked by hand, for comparison | 27 | 34 |
 
+**The final test is planned in [PLAN.md](PLAN.md), published before any final task was run.**
+
 ## How it works
 A rule says which facts about a cell decide its new colour, for example "its own colour and the size of its shape". The table itself is learned fresh from each task's examples. An editor changes the rule list at random, 80 changes per generation, and keeps a change only if practised tasks are solved better. The child replaces its parent only if it is no worse on the held-out types.
 

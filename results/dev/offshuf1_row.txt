@@ -1,0 +1,100 @@
+task arc1d 1d_denoising_mc_14 1d_denoising_mc solved=1 found=1 ops=229 prog=(smooth IN0)
+task arc1d 1d_denoising_mc_15 1d_denoising_mc solved=1 found=1 ops=229 prog=(smooth IN0)
+task arc1d 1d_denoising_mc_46 1d_denoising_mc solved=0 found=1 ops=39745 prog=(symbols (smooth (mask (counts IN0) IN0)))
+task arc1d 1d_denoising_mc_49 1d_denoising_mc solved=0 found=1 ops=149177 prog=(symbols (mask (counts (modall IN0 #2)) IN0))
+task arc1d 1d_denoising_mc_39 1d_denoising_mc solved=1 found=1 ops=229 prog=(smooth IN0)
+task arc1d 1d_denoising_mc_18 1d_denoising_mc solved=1 found=1 ops=229 prog=(smooth IN0)
+task arc1d 1d_denoising_mc_30 1d_denoising_mc solved=1 found=1 ops=229 prog=(smooth IN0)
+task arc1d 1d_denoising_mc_2 1d_denoising_mc solved=1 found=1 ops=229 prog=(smooth IN0)
+task arc1d 1d_denoising_mc_6 1d_denoising_mc solved=1 found=1 ops=229 prog=(smooth IN0)
+task arc1d 1d_denoising_mc_42 1d_denoising_mc solved=1 found=1 ops=229 prog=(smooth IN0)
+task arc1d 1d_flip_7 1d_flip solved=0 found=0 ops=200029 prog=
+task arc1d 1d_flip_48 1d_flip solved=0 found=1 ops=10084 prog=(symbols (cumsum (cumsum (counts IN0))))
+task arc1d 1d_flip_12 1d_flip solved=0 found=0 ops=200002 prog=
+task arc1d 1d_flip_43 1d_flip solved=0 found=1 ops=47418 prog=(symbols (mask (counts (turnby IN0 #1)) IN0))
+task arc1d 1d_flip_21 1d_flip solved=0 found=0 ops=200003 prog=
+task arc1d 1d_flip_33 1d_flip solved=0 found=1 ops=48529 prog=(symbols (mask (counts (turnby IN0 #1)) IN0))
+task arc1d 1d_flip_24 1d_flip solved=0 found=0 ops=200001 prog=
+task arc1d 1d_flip_34 1d_flip solved=0 found=1 ops=46515 prog=(symbols (mask (counts (turnby IN0 #1)) IN0))
+task arc1d 1d_flip_32 1d_flip solved=0 found=0 ops=200003 prog=
+task arc1d 1d_flip_35 1d_flip solved=0 found=0 ops=200004 prog=
+task arc1d 1d_mirror_24 1d_mirror solved=0 found=1 ops=71065 prog=(symbols (cumsum (cumsum (smooth IN0))))
+task arc1d 1d_mirror_30 1d_mirror solved=0 found=0 ops=200005 prog=
+task arc1d 1d_mirror_29 1d_mirror solved=0 found=0 ops=200001 prog=
+task arc1d 1d_mirror_40 1d_mirror solved=0 found=0 ops=200002 prog=
+task arc1d 1d_mirror_38 1d_mirror solved=0 found=0 ops=200001 prog=
+task arc1d 1d_mirror_9 1d_mirror solved=0 found=0 ops=200001 prog=
+task arc1d 1d_mirror_27 1d_mirror solved=0 found=0 ops=200001 prog=
+task arc1d 1d_mirror_6 1d_mirror solved=0 found=0 ops=200062 prog=
+task arc1d 1d_mirror_0 1d_mirror solved=0 found=0 ops=200001 prog=
+task arc1d 1d_mirror_10 1d_mirror solved=0 found=0 ops=200003 prog=
+task arc1d 1d_move_1p_35 1d_move_1p solved=1 found=1 ops=231 prog=(right IN0)
+task arc1d 1d_move_1p_28 1d_move_1p solved=1 found=1 ops=229 prog=(right IN0)
+task arc1d 1d_move_1p_5 1d_move_1p solved=1 found=1 ops=231 prog=(right IN0)
+task arc1d 1d_move_1p_46 1d_move_1p solved=1 found=1 ops=231 prog=(right IN0)
+task arc1d 1d_move_1p_25 1d_move_1p solved=1 found=1 ops=231 prog=(right IN0)
+task arc1d 1d_move_1p_47 1d_move_1p solved=1 found=1 ops=231 prog=(right IN0)
+task arc1d 1d_move_1p_10 1d_move_1p solved=1 found=1 ops=231 prog=(right IN0)
+task arc1d 1d_move_1p_18 1d_move_1p solved=1 found=1 ops=229 prog=(right IN0)
+task arc1d 1d_move_1p_20 1d_move_1p solved=1 found=1 ops=229 prog=(right IN0)
+task arc1d 1d_move_1p_7 1d_move_1p solved=1 found=1 ops=229 prog=(right IN0)
+task arc1d 1d_move_2p_dp_20 1d_move_2p_dp solved=0 found=1 ops=61098 prog=(cat (sort (init (init IN0))) (rev (evens (uniq IN0))))
+task arc1d 1d_move_2p_dp_48 1d_move_2p_dp solved=0 found=0 ops=200031 prog=
+task arc1d 1d_move_2p_dp_46 1d_move_2p_dp solved=0 found=0 ops=200001 prog=
+task arc1d 1d_move_2p_dp_26 1d_move_2p_dp solved=0 found=0 ops=200001 prog=
+task arc1d 1d_move_2p_dp_21 1d_move_2p_dp solved=0 found=0 ops=200004 prog=
+task arc1d 1d_move_2p_dp_5 1d_move_2p_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_move_2p_dp_18 1d_move_2p_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_move_2p_dp_37 1d_move_2p_dp solved=0 found=1 ops=995 prog=(cat (sort (init IN0)) (range #1))
+task arc1d 1d_move_2p_dp_33 1d_move_2p_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_move_2p_dp_30 1d_move_2p_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_move_dp_36 1d_move_dp solved=0 found=1 ops=2703 prog=(cat (sort (init IN0)) (lastrow (runs IN0)))
+task arc1d 1d_move_dp_49 1d_move_dp solved=0 found=0 ops=200002 prog=
+task arc1d 1d_move_dp_11 1d_move_dp solved=0 found=0 ops=200005 prog=
+task arc1d 1d_move_dp_26 1d_move_dp solved=0 found=0 ops=200000 prog=
+task arc1d 1d_move_dp_13 1d_move_dp solved=0 found=1 ops=172428 prog=(cat (sort (without (init IN0) #2)) (drop IN0 (find IN0 #2)))
+task arc1d 1d_move_dp_10 1d_move_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_move_dp_48 1d_move_dp solved=0 found=0 ops=200013 prog=
+task arc1d 1d_move_dp_19 1d_move_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_move_dp_34 1d_move_dp solved=0 found=1 ops=25591 prog=(symbols (cumsum (counts (sort IN0))))
+task arc1d 1d_move_dp_35 1d_move_dp solved=0 found=0 ops=200002 prog=
+task arc1d 1d_pcopy_1c_1 1d_pcopy_1c solved=0 found=0 ops=200002 prog=
+task arc1d 1d_pcopy_1c_23 1d_pcopy_1c solved=0 found=0 ops=200002 prog=
+task arc1d 1d_pcopy_1c_20 1d_pcopy_1c solved=0 found=0 ops=200130 prog=
+task arc1d 1d_pcopy_1c_3 1d_pcopy_1c solved=0 found=0 ops=200000 prog=
+task arc1d 1d_pcopy_1c_49 1d_pcopy_1c solved=0 found=1 ops=25799 prog=(symbols (cumsum (counts (sort IN0))))
+task arc1d 1d_pcopy_1c_15 1d_pcopy_1c solved=0 found=1 ops=25846 prog=(symbols (cumsum (counts (sort IN0))))
+task arc1d 1d_pcopy_1c_8 1d_pcopy_1c solved=0 found=1 ops=26609 prog=(symbols (cumsum (counts (sort IN0))))
+task arc1d 1d_pcopy_1c_4 1d_pcopy_1c solved=0 found=1 ops=25510 prog=(symbols (cumsum (sort (counts IN0))))
+task arc1d 1d_pcopy_1c_45 1d_pcopy_1c solved=0 found=0 ops=200003 prog=
+task arc1d 1d_pcopy_1c_21 1d_pcopy_1c solved=0 found=0 ops=200002 prog=
+task arc1d 1d_recolor_cnt_42 1d_recolor_cnt solved=0 found=0 ops=200005 prog=
+task arc1d 1d_recolor_cnt_17 1d_recolor_cnt solved=0 found=0 ops=200056 prog=
+task arc1d 1d_recolor_cnt_10 1d_recolor_cnt solved=0 found=0 ops=200005 prog=
+task arc1d 1d_recolor_cnt_27 1d_recolor_cnt solved=0 found=0 ops=200005 prog=
+task arc1d 1d_recolor_cnt_15 1d_recolor_cnt solved=0 found=0 ops=200001 prog=
+task arc1d 1d_recolor_cnt_25 1d_recolor_cnt solved=0 found=0 ops=200000 prog=
+task arc1d 1d_recolor_cnt_21 1d_recolor_cnt solved=0 found=0 ops=200012 prog=
+task arc1d 1d_recolor_cnt_33 1d_recolor_cnt solved=0 found=0 ops=200036 prog=
+task arc1d 1d_recolor_cnt_40 1d_recolor_cnt solved=0 found=0 ops=200004 prog=
+task arc1d 1d_recolor_cnt_23 1d_recolor_cnt solved=0 found=0 ops=200000 prog=
+task arc1d 1d_recolor_oe_43 1d_recolor_oe solved=0 found=1 ops=10340 prog=(symbols (cumsum (counts (holes IN0))))
+task arc1d 1d_recolor_oe_26 1d_recolor_oe solved=0 found=0 ops=200012 prog=
+task arc1d 1d_recolor_oe_9 1d_recolor_oe solved=0 found=0 ops=200000 prog=
+task arc1d 1d_recolor_oe_49 1d_recolor_oe solved=0 found=0 ops=200003 prog=
+task arc1d 1d_recolor_oe_8 1d_recolor_oe solved=1 found=1 ops=46867 prog=(symbols (mask (range (len IN0)) IN0))
+task arc1d 1d_recolor_oe_44 1d_recolor_oe solved=0 found=0 ops=200001 prog=
+task arc1d 1d_recolor_oe_17 1d_recolor_oe solved=0 found=1 ops=173514 prog=(symbols (cumsum (cumsum (counts (holes IN0)))))
+task arc1d 1d_recolor_oe_11 1d_recolor_oe solved=0 found=1 ops=189593 prog=(symbols (cumsum (cumsum (counts (holes IN0)))))
+task arc1d 1d_recolor_oe_42 1d_recolor_oe solved=0 found=0 ops=200001 prog=
+task arc1d 1d_recolor_oe_7 1d_recolor_oe solved=0 found=0 ops=200002 prog=
+task arc1d 1d_scale_dp_23 1d_scale_dp solved=0 found=0 ops=200004 prog=
+task arc1d 1d_scale_dp_12 1d_scale_dp solved=0 found=0 ops=200002 prog=
+task arc1d 1d_scale_dp_30 1d_scale_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_scale_dp_2 1d_scale_dp solved=0 found=0 ops=200004 prog=
+task arc1d 1d_scale_dp_27 1d_scale_dp solved=0 found=1 ops=180595 prog=(cat (init (replace IN0 #0 (first IN0))) (drop IN0 #8))
+task arc1d 1d_scale_dp_36 1d_scale_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_scale_dp_15 1d_scale_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_scale_dp_11 1d_scale_dp solved=0 found=0 ops=200002 prog=
+task arc1d 1d_scale_dp_0 1d_scale_dp solved=0 found=0 ops=200003 prog=
+task arc1d 1d_scale_dp_42 1d_scale_dp solved=0 found=0 ops=200000 prog=
